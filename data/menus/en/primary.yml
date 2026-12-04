@@ -77,7 +77,7 @@ items:
   file: content/en/events/_index.html
 - title: T·I·A·S
   slug: t-i-a-s
-  target: https://tiaslab.uvigo.gal/
+  target: ''
   kind: url
   new_tab: true
   children:
