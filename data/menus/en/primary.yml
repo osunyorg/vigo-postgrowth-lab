@@ -77,9 +77,9 @@ items:
   file: content/en/events/_index.html
 - title: T·I·A·S Science
   slug: t-i-a-s-science
-  target: ''
-  kind: blank
-  new_tab: false
+  target: https://tiaslab.uvigo.gal/
+  kind: url
+  new_tab: true
   children:
   - title: LivingLab (Citizen Participation)
     slug: livinglab-citizen-participation
@@ -88,13 +88,14 @@ items:
     new_tab: false
     children: []
     descendants_targets: []
-  - title: Dissemination and knowledge transfer
-    slug: dissemination-and-knowledge-transfer
-    target: ''
-    kind: blank
-    new_tab: false
+  - title: T·I·A·S Ciencia
+    slug: t-i-a-s-ciencia
+    target: https://cienciatias.es/
+    kind: url
+    new_tab: true
     children: []
     descendants_targets: []
   descendants_targets:
   - ''
+  - https://cienciatias.es/
 
