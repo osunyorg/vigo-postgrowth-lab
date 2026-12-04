@@ -75,17 +75,17 @@ items:
   descendants_targets: []
   path: "/events"
   file: content/en/events/_index.html
-- title: T·I·A·S Science
-  slug: t-i-a-s-science
+- title: T·I·A·S
+  slug: t-i-a-s
   target: https://tiaslab.uvigo.gal/
   kind: url
   new_tab: true
   children:
-  - title: LivingLab (Citizen Participation)
-    slug: livinglab-citizen-participation
-    target: ''
-    kind: blank
-    new_tab: false
+  - title: T·I·A·S Lab
+    slug: t-i-a-s-lab
+    target: https://tiaslab.uvigo.gal/
+    kind: url
+    new_tab: true
     children: []
     descendants_targets: []
   - title: T·I·A·S Ciencia
@@ -96,6 +96,6 @@ items:
     children: []
     descendants_targets: []
   descendants_targets:
-  - ''
   - https://cienciatias.es/
+  - https://tiaslab.uvigo.gal/
 
