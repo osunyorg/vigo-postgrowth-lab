@@ -79,7 +79,7 @@ items:
   slug: t-i-a-s
   target: ''
   kind: url
-  new_tab: true
+  new_tab: false
   children:
   - title: T·I·A·S Lab
     slug: t-i-a-s-lab
